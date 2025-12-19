@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Shopee Affiliate Scraper Pro Blue",
+  "version": "3.0.0",
+  "description": "Scraper with Commission Calc, Draggable UI, and Blue Theme.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "host_permissions": ["*://*.shopee.co.id/*", "*://*.shopee.com/*"],
+  "web_accessible_resources": [{ "resources": ["style.css"], "matches": ["<all_urls>"] }],
+  "content_scripts": [{ "matches": ["*://*.shopee.co.id/*"], "js": ["content.js"], "run_at": "document_idle" }]
+}
